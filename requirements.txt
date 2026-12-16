@@ -1,0 +1,9 @@
+numpy
+scipy
+opencv-python
+scikit-image
+scikit-learn
+pandas
+matplotlib
+torch
+facenet-pytorch   # MTCNN reference detector (GPU optional)
